@@ -10,13 +10,13 @@
         </button>
         <div className="items-center box-border caret-transparent gap-x-1.5 flex basis-[0%] grow min-h-0 min-w-0 outline-[3px] gap-y-1.5 no-underline overflow-auto md:min-h-0 md:min-w-0">
           <button type="button" className="items-center bg-slate-100 caret-transparent flex shrink-0 h-12 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline w-20 border border-gray-200 px-2 py-0 rounded-lg md:min-h-0 md:min-w-0">
-            <img src="/images/free.png" alt="Free" className="box-border caret-transparent max-h-6 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
+            <img src="images/free.png" alt="Free" className="box-border caret-transparent max-h-6 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
           </button>
           <button type="button" className="items-center bg-slate-100 caret-transparent flex shrink-0 h-12 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline w-20 border border-gray-200 px-2 py-0 rounded-lg md:min-h-0 md:min-w-0">
-            <img src="/images/bouygues.png" alt="Bouygues Telecom" className="box-border caret-transparent max-h-6 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
+            <img src="images/bouygues.png" alt="Bouygues Telecom" className="box-border caret-transparent max-h-6 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
           </button>
           <button type="button" className="items-center bg-slate-100 caret-transparent flex shrink-0 h-12 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline w-20 border border-gray-200 px-2 py-0 rounded-lg md:min-h-0 md:min-w-0">
-            <img src="/images/sfr.png" alt="SFR" className="box-border caret-transparent max-h-7 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
+            <img src="images/sfr.png" alt="SFR" className="box-border caret-transparent max-h-7 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-0 md:min-w-0" />
           </button>
           <span className="box-border caret-transparent text-slate-500 block shrink-0 text-sm font-semibold leading-5 min-h-0 min-w-0 outline-[3px] no-underline text-nowrap md:min-h-0 md:min-w-0">{"+ d'autres"}</span>
         </div>
@@ -34,5 +34,6 @@
     </div>
   );
 };
+
 
 

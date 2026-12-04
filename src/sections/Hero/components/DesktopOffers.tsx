@@ -13,13 +13,13 @@
             <span className="bg-slate-300 box-border caret-transparent block h-2 min-h-0 min-w-0 outline-[3px] no-underline w-3/5 rounded-full md:min-h-[auto] md:min-w-[auto]"></span>
           </button>
           <button type="button" className="items-center bg-slate-100 caret-transparent flex basis-[0%] grow shrink-0 h-14 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline border border-gray-200 px-2 py-0 rounded-lg md:min-h-[auto] md:min-w-[auto]">
-            <img src="/images/free.png" alt="Free" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
+            <img src="images/free.png" alt="Free" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
           </button>
           <button type="button" className="items-center bg-slate-100 caret-transparent flex basis-[0%] grow shrink-0 h-14 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline border border-gray-200 px-2 py-0 rounded-lg md:min-h-[auto] md:min-w-[auto]">
-            <img src="/images/bouygues.png" alt="Bouygues Telecom" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
+            <img src="images/bouygues.png" alt="Bouygues Telecom" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
           </button>
           <button type="button" className="items-center bg-slate-100 caret-transparent flex basis-[0%] grow shrink-0 h-14 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline border border-gray-200 px-2 py-0 rounded-lg md:min-h-[auto] md:min-w-[auto]">
-            <img src="/images/sfr.png" alt="SFR" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
+            <img src="images/sfr.png" alt="SFR" className="box-border caret-transparent max-h-8 max-w-full min-h-0 min-w-0 object-contain outline-[3px] no-underline md:min-h-[auto] md:min-w-[auto]" />
           </button>
           <span className="box-border caret-transparent text-slate-500 block shrink-0 text-xs font-semibold leading-4 min-h-0 min-w-0 outline-[3px] no-underline text-nowrap md:min-h-[auto] md:min-w-[auto]">{"+ d'autres"}</span>
           <button type="button" className="items-center bg-slate-200 caret-transparent flex basis-[0%] grow shrink-0 h-11 justify-center min-h-0 min-w-0 outline-[3px] text-center no-underline border border-gray-300 p-0 rounded-lg md:min-h-[auto] md:min-w-[auto]">
@@ -40,5 +40,6 @@
     </div>
   );
 };
+
 
 

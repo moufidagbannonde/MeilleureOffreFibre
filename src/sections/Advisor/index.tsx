@@ -37,7 +37,7 @@ export const Advisor = () => {
         </div>
         <div className="w-full">
           <img
-            src="/images/advisor.jpeg"
+            src="images/advisor.jpeg"
             alt="Conseiller au téléphone avec un casque"
             className="h-[320px] w-full rounded-xl object-cover object-center sm:h-[400px] md:h-[468px]"
           />
@@ -49,3 +49,4 @@ export const Advisor = () => {
     </section>
   );
 };
+

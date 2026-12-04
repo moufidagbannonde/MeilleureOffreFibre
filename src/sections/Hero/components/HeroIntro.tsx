@@ -5,7 +5,7 @@ export const HeroIntro = () => {
     <div className="box-border caret-transparent min-h-80 min-w-[auto] outline-[3px] relative no-underline overflow-hidden rounded-none md:min-h-0 md:rounded-2xl">
       <picture className="box-border caret-transparent outline-[3px] no-underline">
         <img
-          src="/images/family-fibre.jpeg"
+          src="images/family-fibre.jpeg"
           alt="Famille profitant de sa box internet"
           className="box-border caret-transparent h-full max-w-full object-cover outline-[3px] absolute no-underline w-full inset-0"
         />
@@ -36,4 +36,5 @@ export const HeroIntro = () => {
     </div>
   );
 };
+
 
