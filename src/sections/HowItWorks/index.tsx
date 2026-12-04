@@ -21,7 +21,7 @@ export const HowItWorks = () => {
         />
         <StepCard
           stepNumber="03"
-          icon="advisor"
+          icon="offer"
           title="Recevez votre offre"
           description="Retrouvez toutes les remises, les réductions et les offres de remboursement sur les offres internet."
         />
@@ -29,3 +29,5 @@ export const HowItWorks = () => {
     </section>
   );
 };
+
+
